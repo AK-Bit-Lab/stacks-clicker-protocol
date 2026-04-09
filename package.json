@@ -1,0 +1,29 @@
+{
+  "name": "stacks-clicker-protocol",
+  "version": "0.1.2",
+  "description": "Protocol layer for Stacks Clicker - Core blockchain interactions and contract utilities",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "keywords": [
+    "stacks",
+    "clicker",
+    "protocol",
+    "blockchain"
+  ],
+  "author": "AdekunleBamz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AdekunleBamz/stacks-clicker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AdekunleBamz/stacks-clicker/issues"
+  },
+  "homepage": "https://github.com/AdekunleBamz/stacks-clicker#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
